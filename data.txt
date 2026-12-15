@@ -1,0 +1,3 @@
+
+Welcome to AJAX Programming!
+AJAX allows web pages to load data without refreshing the entire page.
